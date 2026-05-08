@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Survey — 华为HMI Lab论文洞察"
+  short_description: "批量阅读学术论文，自动聚类趋势并逐篇单页深挖（概述/方法/关键证据/结果/结论边界），强制关键原图与长图注，输出华为咨询风格PPT（封面/目录/封底齐全）。中英双语。"
+  default_prompt: "Use $paper-survey to generate a Huawei-style conference learning deck from academic papers. Follow V1.1 hard rules: 1) Parse papers and build index, 2) Cluster into trend chapters, 3) One paper = one slide (overview + method + key evidence + results + conclusion boundary), 4) MANDATORY: each paper keeps one key original figure with caption 'Figure X from [P0X]' (or recreated label), 5) Prohibit target architecture/roadmap/KPI pages, 6) Include cover + contents + closing, 7) Visual style: Huawei red/gray, Microsoft YaHei, high density, slight corner radius (~8px), no overflow. If user asks bilingual output, generate both CN and EN pptx with non-duplicate filenames."

@@ -1,0 +1,31 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets and local runtime config
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+id_rsa
+id_ed25519
+
+# Generated deck/report artifacts
+*.tmp
+*.log
+.tmp*/
+.pptx-huawei-tmp/
+.tmp_paper_survey/
+tmp/
+output/
+

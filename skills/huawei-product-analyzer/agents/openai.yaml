@@ -1,0 +1,4 @@
+interface:
+  display_name: "Huawei Product Analyzer"
+  short_description: "Generate Huawei-style competitive insight reports"
+  default_prompt: "Use $huawei-product-analyzer to generate a deep competitive analysis report for a target product."

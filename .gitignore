@@ -4,13 +4,20 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
+# Package/runtime caches
 node_modules/
 dist/
 build/
+.cache/
+cache/
+runtime/
+.runtime/
 .venv/
 venv/
+target/
 
-# Secrets and local runtime config
+# Credentials and local config
 .env
 .env.*
 *.pem
@@ -19,13 +26,21 @@ venv/
 *.mobileprovision
 id_rsa
 id_ed25519
+*.kdbx
 
-# Generated deck/report artifacts
+# Generated artifacts
 *.tmp
 *.log
 .tmp*/
+tmp/
+temp/
+output/
+outputs/
+exports/
 .pptx-huawei-tmp/
 .tmp_paper_survey/
-tmp/
-output/
 
+# OS/editor
+.vscode/
+.idea/
+*.swp

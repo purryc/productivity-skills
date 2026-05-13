@@ -7,6 +7,16 @@ description: Create and present web-based slidedecks for developers using Slidev
 
 Web-based slides maker built on Vite, Vue, and Markdown.
 
+## Role Boundary
+
+For this user's high-quality presentation pipeline, Slidev is the editable reconstruction layer, not the content-depth or aesthetic decision layer.
+
+When creating a real Slidev/PPTX/PDF/DOCX deliverable, first use `$deliverable-director` to produce the `Quality Brief`. Default route when visual quality matters:
+
+`Quality Brief -> imagegen layout master -> Slidev editable reconstruction -> editable PPTX -> PDF`
+
+Use imagegen for visual master layouts, product/UI/photo scenes, mood, short tags, and placeholder blocks. Rebuild all real titles, body text, tables, labels, timelines, and mechanisms in Slidev as editable text/HTML/CSS. Do not rely on generated images for long body copy.
+
 ## When to Use
 
 - Technical presentations or slidedecks with live code examples

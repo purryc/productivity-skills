@@ -1,0 +1,5 @@
+interface:
+  display_name: "UX Research Synthesis"
+  short_description: "Plan, run, and synthesize UX research"
+  brand_color: "#2563EB"
+  default_prompt: "Use $user-research-synthesis to synthesize these UX research notes into findings, opportunities, and next actions."
